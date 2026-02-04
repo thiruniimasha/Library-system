@@ -14,6 +14,13 @@ public class Main {
         myLibrary.addBook(book2);
 
         myLibrary.showAllBooks();
+
+        Book found = myLibrary.findBookByName("Harry Potter");
+        if(found != null){
+            System.out.println("Book Found: "+ found.getBookName());
+        }else{
+            System.out.println("Sorry, book not found!");
+        }
     }
 
 }

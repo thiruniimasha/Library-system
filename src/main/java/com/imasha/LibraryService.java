@@ -19,5 +19,18 @@ public class LibraryService {
         }
    }
 
+   public int noOfBooks(){
+        return bookList.size();
+   }
+
+   public Book findBookByName (String name){
+        for(Book b : bookList){
+            if(b.getBookName().equalsIgnoreCase(name)){
+                return b;
+            }
+        }
+        return null;
+   }
+
 
 }
