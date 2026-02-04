@@ -32,5 +32,17 @@ public class LibraryService {
         return null;
    }
 
+   public void deleteBook(int id){
+        for(int i=0; i<bookList.size(); i++){
+            if(bookList.get(i).getBookId() == id){
+                bookList.remove(i);
+                System.out.println("Book with ID " +id+ " deleted successfully!");
+                return;
+            }
+
+        }
+        System.out.println("Book not found!");
+   }
+
 
 }
